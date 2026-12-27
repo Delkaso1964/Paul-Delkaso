@@ -23,3 +23,9 @@ Author, independent researcher and inventor. Explore my professional background 
 ## About this repository
 
 This repository is a public professional portfolio, not a release of proprietary software. All rights reserved. No license to proprietary technology is granted.
+
+## Explore the portfolio
+
+- [Individual project documentation](projects/README.md)
+- [Research and publications](research/README.md)
+- [Public demonstrations](demonstrations/README.md)
