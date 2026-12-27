@@ -31,3 +31,11 @@ This repository is a public professional portfolio, not a release of proprietary
 - [Public demonstrations](demonstrations/README.md)
 
 - [Standalone educational file integrity example](examples/file-integrity/README.md) (not proprietary product code)
+
+### Additional educational examples
+
+- [Financial analytics](examples/financial-analytics/README.md)
+- [Battery storage calculation](examples/battery-storage/README.md)
+- [Service scheduling](examples/service-scheduling/README.md)
+
+These are standalone learning examples, not proprietary product implementations.
