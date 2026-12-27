@@ -29,3 +29,5 @@ This repository is a public professional portfolio, not a release of proprietary
 - [Individual project documentation](projects/README.md)
 - [Research and publications](research/README.md)
 - [Public demonstrations](demonstrations/README.md)
+
+- [Standalone educational file integrity example](examples/file-integrity/README.md) (not proprietary product code)
